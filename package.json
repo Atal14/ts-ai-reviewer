@@ -1,0 +1,33 @@
+{
+  "name": "ts-ai-reviewer",
+  "version": "1.0.0",
+  "description": "Local AI agent that reviews TypeScript and Angular files using Ollama",
+  "main": "dist/agent.js",
+  "scripts": {
+    "review": "ts-node src/agent.ts",
+    "review:angular": "ts-node src/agent.ts",
+    "build": "tsc",
+    "start": "node dist/agent.js"
+  },
+  "keywords": [
+    "typescript",
+    "angular",
+    "code-review",
+    "ollama",
+    "ai",
+    "local-llm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "glob": "^11.0.0",
+    "ollama": "^0.5.9"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "cross-env": "^10.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
